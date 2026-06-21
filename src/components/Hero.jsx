@@ -14,7 +14,7 @@ export default function Hero() {
     <div className="max-w-md">
       <h1 className="mb-5 text-5xl font-bold">Добро пожаловать в PC Market </h1>
       <p className="mb-5">
-        тут вы можете купить пк для игры и также для учёбы
+        тут вы можете купить пк для игры и для монтажа и для работы
       </p>
     </div>
   </div>
